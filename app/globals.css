@@ -24,3 +24,17 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Ensure form inputs and textareas show dark/black text for better readability */
+input[type="text"],
+input[type="search"],
+textarea,
+input:not([type]),
+select {
+  color: #000 !important;
+}
+
+/* Also make placeholder text darker so it's legible */
+::placeholder {
+  color: rgba(0,0,0,0.5) !important;
+}
